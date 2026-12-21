@@ -1,0 +1,418 @@
+{
+ "task": "07_CF803F",
+ "title": "Coprime Subsequences",
+ "original_index": 11,
+ "checker": "tokens",
+ "note": "Generated data, separate from the supplied files. Expected answers come from the C++ reference and were accepted only when the independent implementation (and, for tiny tiers, oracle.py) agreed.",
+ "tests": [
+  {
+   "test": "04_gen_tiny_01",
+   "case": "tiny0",
+   "tier": "tiny",
+   "seed": 100,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "143098551fcd9f7440dffaa68a9cd879295bc107aa9ed0dfdc57d8562372c41e",
+   "bytes_in": 11,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+   "reference_ms": 12,
+   "independent_ms": 13,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_02",
+   "case": "tiny1",
+   "tier": "tiny",
+   "seed": 101,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "825ab76e2ca9b74422701cba9d0e1f43bfe58e26a30a285d5f3a138acb2c9101",
+   "bytes_in": 24,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "fd0f7e53c5b02b688a57ee37f3d52065cb168a7b9fd5a3abd93d37e1559fbd30",
+   "reference_ms": 11,
+   "independent_ms": 13,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_03",
+   "case": "tiny2",
+   "tier": "tiny",
+   "seed": 102,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "591689e61153e70bbf288d1884f4cc7c7fc3816cfcc11f0df8ac6a22b061b7b8",
+   "bytes_in": 10,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+   "reference_ms": 11,
+   "independent_ms": 14,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_04",
+   "case": "tiny3",
+   "tier": "tiny",
+   "seed": 103,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "e8ddb68fafd5510dc62c2f52de391380c82bc2ed7243bcc5b837fb74e9d5e48c",
+   "bytes_in": 34,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "f8c66e2fcefd475704ce0e253f5b5bdac34dcd28fb1de66838c8e67e9227e62b",
+   "reference_ms": 11,
+   "independent_ms": 13,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_05",
+   "case": "tiny4",
+   "tier": "tiny",
+   "seed": 104,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "8f23f724d30f28e87e75b9f18080012e3d57877ca121e79e2568da552c885422",
+   "bytes_in": 5,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+   "reference_ms": 11,
+   "independent_ms": 13,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_06",
+   "case": "tiny5",
+   "tier": "tiny",
+   "seed": 105,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "271b26daa7c4af329ff93d11db709d576b87da2ef9fbac74351098c26c52d0ac",
+   "bytes_in": 31,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "83cf8b609de60036a8277bd0e96135751bbc07eb234256d4b65b893360651bf2",
+   "reference_ms": 11,
+   "independent_ms": 13,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_07",
+   "case": "tiny6",
+   "tier": "tiny",
+   "seed": 106,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "c37d7f7784c07dc8606c35a7f1e70edfe0deea59f8883d1e46bd88baced01519",
+   "bytes_in": 34,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "f8eebb16fad8156c037189e6940ed46ddc859410c65a31e17a91512622379a90",
+   "reference_ms": 11,
+   "independent_ms": 12,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_08",
+   "case": "tiny7",
+   "tier": "tiny",
+   "seed": 107,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "c0eb0b1c13231b98de1b825de6d8dc9c0d6db8448a8380435c44437688a3752f",
+   "bytes_in": 14,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+   "reference_ms": 11,
+   "independent_ms": 13,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_09",
+   "case": "tiny8",
+   "tier": "tiny",
+   "seed": 108,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "f852fb8c84e8ce0f929812f584c60e991a738791e7d0f3aa047a681f0a25ff3a",
+   "bytes_in": 8,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+   "reference_ms": 11,
+   "independent_ms": 13,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_10",
+   "case": "tiny9",
+   "tier": "tiny",
+   "seed": 109,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "9cd21bb62c3b370932b6be341abf9adbda5094086292babbd9998d4e1f9562d9",
+   "bytes_in": 12,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+   "reference_ms": 11,
+   "independent_ms": 12,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_11",
+   "case": "tiny_one",
+   "tier": "tiny",
+   "seed": 120,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "ad0fadf63cc7cd779ce475e345bf4063565b63a3c2efef1eebc89790aaa6acba",
+   "bytes_in": 4,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+   "reference_ms": 10,
+   "independent_ms": 12,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_12",
+   "case": "tiny_two",
+   "tier": "tiny",
+   "seed": 121,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "a6e2b7a040683432de03a18fd8a1939a2fdf82585b364bfc874bdd4095c4cae1",
+   "bytes_in": 4,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+   "reference_ms": 11,
+   "independent_ms": 13,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_01",
+   "case": "edge_all1",
+   "tier": "edge",
+   "seed": 200,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "21890e44acdc7a19219f32496caa2ccf00b27cca7a312fd986239ab84ff9f3d6",
+   "bytes_in": 200007,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "d2051b6979eec35a196a30da9f66f878cdbe4b72d93d3824c480292cb03dd35b",
+   "reference_ms": 12,
+   "independent_ms": 16,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_02",
+   "case": "edge_allmax",
+   "tier": "edge",
+   "seed": 201,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "9c0982002f31ea70d342e2180b346d028ff0c2f8769eb31517c5a7294068198b",
+   "bytes_in": 700007,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+   "reference_ms": 15,
+   "independent_ms": 18,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_03",
+   "case": "edge_all_even",
+   "tier": "edge",
+   "seed": 202,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "2d26d1d2b6021285c0edad01351c89634beec999ef3c738db5c6b078ab94d05e",
+   "bytes_in": 588729,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+   "reference_ms": 15,
+   "independent_ms": 17,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_04",
+   "case": "edge_distinct",
+   "tier": "edge",
+   "seed": 203,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "c52c636ddcd82b82a92b850bb5206160e8867f6fa70ce1a4bcb6bb9b147af3f4",
+   "bytes_in": 588902,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "84743a7bc35c8e3e32fa4d13eaa34a83c5b73c5ca2ae505de2dd14d7d775f6a5",
+   "reference_ms": 14,
+   "independent_ms": 18,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_05",
+   "case": "edge_divisorrich",
+   "tier": "edge",
+   "seed": 204,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "75ea33ad1c883c854b6bb8d1382f3e90cf339a14c6941fc7466cf6dd549f766e",
+   "bytes_in": 600007,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+   "reference_ms": 15,
+   "independent_ms": 20,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_06",
+   "case": "edge_one_odd_out",
+   "tier": "edge",
+   "seed": 205,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "4b13d6d78067b1fa59502f328448a1ce987cb62d4366fd542ba4033499b78d1c",
+   "bytes_in": 200008,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "e21d5b4f1203dd4c031ca02755d6b1be6a63814277258a6a57a743a9c945ce48",
+   "reference_ms": 32,
+   "independent_ms": 25,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_07",
+   "case": "edge_primes",
+   "tier": "edge",
+   "seed": 206,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "fb350089997e6e54b15aef0d9f18f7c68e909ab770ecd9870686c548153511d9",
+   "bytes_in": 585122,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "1ad208fb5ebe2710c21d934c90703ee50d31974038c5ca6cca699f2ada4d6776",
+   "reference_ms": 15,
+   "independent_ms": 20,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_08",
+   "case": "edge_three_pairwise",
+   "tier": "edge",
+   "seed": 207,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "c2e914404e43b111db4940dee03b6432c3f53223de9475545f8c08cadba8f575",
+   "bytes_in": 266177,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "49774a3cf6c1591887fe8dd9121b2e91c28d37736e5c015b9dc1ebacbd91a214",
+   "reference_ms": 16,
+   "independent_ms": 17,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "06_gen_stress_01",
+   "case": "stress_random",
+   "tier": "stress",
+   "seed": 300,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "da9d19618bc18fef373dc5e02333d6980c3de6499a450f4e095064373d1458dc",
+   "bytes_in": 588835,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "7eab12b23d6a3ca52bf3f18bd8d9d733c0fd3e806e5a2f949cd4a32087efbd05",
+   "reference_ms": 15,
+   "independent_ms": 19,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "06_gen_stress_02",
+   "case": "stress_multiples",
+   "tier": "stress",
+   "seed": 301,
+   "generator": "testlab/tasks_a.py",
+   "sha256_in": "609e5799e641169bd6c79e9cde715870c5a81033853a12ca34614769eb6d78f1",
+   "bytes_in": 577057,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "40ce59802e76e759817a003b23a8dda9cb53801c88cd8f1dd296194a9926476c",
+   "reference_ms": 17,
+   "independent_ms": 22,
+   "reference_over_half_tl": false
+  }
+ ],
+ "rejected": []
+}

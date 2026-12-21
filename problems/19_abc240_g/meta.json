@@ -1,0 +1,12 @@
+{
+  "url": "https://atcoder.jp/contests/abc240/tasks/abc240_g",
+  "title": "Teleporting Takahashi",
+  "time_ms": 3000,
+  "memory_mb": 1024,
+  "id": "abc240_g",
+  "order": 19,
+  "original_index": 5,
+  "cf_rating": null,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

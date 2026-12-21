@@ -1,0 +1,12 @@
+{
+  "url": "https://atcoder.jp/contests/abc208/tasks/abc208_e",
+  "title": "Digit Products",
+  "time_ms": 2000,
+  "memory_mb": 1024,
+  "id": "abc208_e",
+  "order": 5,
+  "original_index": 17,
+  "cf_rating": null,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

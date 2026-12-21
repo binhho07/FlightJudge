@@ -1,0 +1,12 @@
+{
+  "url": "https://codeforces.com/problemset/problem/1717/E",
+  "title": "Madoka and The Best University",
+  "time_ms": 1000,
+  "memory_mb": 256,
+  "id": "CF1717E",
+  "order": 12,
+  "original_index": 12,
+  "cf_rating": 2200,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

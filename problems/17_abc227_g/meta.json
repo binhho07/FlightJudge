@@ -1,0 +1,12 @@
+{
+  "url": "https://atcoder.jp/contests/abc227/tasks/abc227_g",
+  "title": "Divisors of Binomial Coefficient",
+  "time_ms": 2000,
+  "memory_mb": 1024,
+  "id": "abc227_g",
+  "order": 17,
+  "original_index": 19,
+  "cf_rating": null,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

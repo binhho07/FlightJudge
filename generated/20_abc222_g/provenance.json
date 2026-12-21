@@ -1,0 +1,232 @@
+{
+ "task": "20_abc222_g",
+ "title": "222",
+ "original_index": 20,
+ "checker": "tokens",
+ "note": "Generated data, separate from the supplied files. Expected answers come from the C++ reference and were accepted only when the independent implementation (and, for tiny tiers, oracle.py) agreed.",
+ "tests": [
+  {
+   "test": "04_gen_tiny_01",
+   "case": "tiny0",
+   "tier": "tiny",
+   "seed": 100,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "47228877f4ee911310f6e8bd5ce32d6949cd2b2601b49bb2a7c5fbf7efd338be",
+   "bytes_in": 137,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "b51e55a0d210f44a9234c5f89fe655681d1c5045caac7395c16276182dabdd90",
+   "reference_ms": 10,
+   "independent_ms": 10,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_02",
+   "case": "tiny1",
+   "tier": "tiny",
+   "seed": 101,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "38d7e32bb075ad9e5800692a58a727142d03030e075e4dbd64f944275f8c7896",
+   "bytes_in": 267,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "8800cae05a70f3b211557b929d9e6efe8559c859270c1de419d25914763b5c08",
+   "reference_ms": 11,
+   "independent_ms": 10,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_03",
+   "case": "tiny2",
+   "tier": "tiny",
+   "seed": 102,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "616b7b864ccf1955e9cf8386084dccc4a3810959051cb0259a99ca48482c2617",
+   "bytes_in": 140,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "53695ee07a288135ad2961d039a9ea9bc4291097a0856eafc47f30d42e09cc30",
+   "reference_ms": 9,
+   "independent_ms": 9,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_04",
+   "case": "tiny3",
+   "tier": "tiny",
+   "seed": 103,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "e1aabd373a125eaaf03ed6c62b727cc44fb82d026606b8bd4d95f41abb5a9e7c",
+   "bytes_in": 231,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "ea83e31d246df84964e9878e2ccc1bbb2bdeb75ec8e1c0a479ef41ccacc953ec",
+   "reference_ms": 10,
+   "independent_ms": 10,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_05",
+   "case": "tiny4",
+   "tier": "tiny",
+   "seed": 104,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "43922114a7fa709696779e9206faefb77e172367327504fbcee616f9329aabf0",
+   "bytes_in": 94,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "1b594c284599aa3d4b9b00451b2d3c2a18d955494eb2b030b861df0f047bf29c",
+   "reference_ms": 10,
+   "independent_ms": 10,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "04_gen_tiny_06",
+   "case": "tiny_first",
+   "tier": "tiny",
+   "seed": 110,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "7537b61e351617e67675553583323f80d03018c5207c665055bfde70f3b7f5ec",
+   "bytes_in": 696,
+   "verified_by": [
+    "independent",
+    "oracle",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "ffa444d3821ff6627d3989a13f763ec06a92f17a4f288bc43947939ecf4a4262",
+   "reference_ms": 10,
+   "independent_ms": 9,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_01",
+   "case": "edge_big_primes",
+   "tier": "edge",
+   "seed": 200,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "b9e215ac8072852d41979d927fe915237038fed7bc9bed5ba007aa184d484c29",
+   "bytes_in": 1804,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "b2bccad70d5001dbf462b1c3a21aef36a9d663827e4181614023339bd2da213d",
+   "reference_ms": 12,
+   "independent_ms": 191,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_02",
+   "case": "edge_special",
+   "tier": "edge",
+   "seed": 201,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "2ced484ad839c6242dce63eb122c3586de5b6bdaf5d9effe17d681441b37af3e",
+   "bytes_in": 217,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "8126f7510639b116fe375b3e505588f986f3e76b01e24b43c600858f72ef343c",
+   "reference_ms": 10,
+   "independent_ms": 17,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_03",
+   "case": "edge_twice_primes",
+   "tier": "edge",
+   "seed": 202,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "fc87013dfbbbb64e454128889ddfeb1fa4b8d6464bf5e17dbd3838fe7558a0c8",
+   "bytes_in": 1804,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "76de283ffb8ec7f5688ade684f6db566768851e57973fd150a5b91ef9d7e0575",
+   "reference_ms": 12,
+   "independent_ms": 108,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "05_gen_edge_04",
+   "case": "edge_multiples_bad",
+   "tier": "edge",
+   "seed": 203,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "088fa585dad0fe63c83b92d21355abfbe54954819fe97ca58ff6cebdcc18d7b7",
+   "bytes_in": 1777,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "b50a7ec9c81864141a296c1c0a568829bfc1d37508017f2d3d7f7f35bfa0ee4f",
+   "reference_ms": 10,
+   "independent_ms": 10,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "06_gen_stress_01",
+   "case": "stress_random",
+   "tier": "stress",
+   "seed": 300,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "081fb1cc2a1895d3d209f23826afb49794c6e9ed8cdb98e4186bba6113039f66",
+   "bytes_in": 1782,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "0ba9a452ffa1d441b6d786ff8fc91f4487a13e7c93b8e35c6d3c9abe62082871",
+   "reference_ms": 11,
+   "independent_ms": 67,
+   "reference_over_half_tl": false
+  },
+  {
+   "test": "06_gen_stress_02",
+   "case": "stress_large",
+   "tier": "stress",
+   "seed": 301,
+   "generator": "testlab/tasks_c.py",
+   "sha256_in": "25bb253c9755261cc8b8f3b4546f4b08f37d4b81ae12cee42fc9cf1ef1af6fb3",
+   "bytes_in": 1804,
+   "verified_by": [
+    "independent",
+    "reference"
+   ],
+   "comparison": "tokens",
+   "sha256_ans": "4ccd823ca420c9c076b71789f6fd9aab9365f8512c6a91bbb27dc99078b43ef6",
+   "reference_ms": 11,
+   "independent_ms": 100,
+   "reference_over_half_tl": false
+  }
+ ],
+ "rejected": []
+}

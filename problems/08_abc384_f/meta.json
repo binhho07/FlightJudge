@@ -1,0 +1,12 @@
+{
+  "url": "https://atcoder.jp/contests/abc384/tasks/abc384_f",
+  "title": "Double Sum 2",
+  "time_ms": 4000,
+  "memory_mb": 1024,
+  "id": "abc384_f",
+  "order": 8,
+  "original_index": 16,
+  "cf_rating": null,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

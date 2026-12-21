@@ -1,0 +1,12 @@
+{
+  "url": "https://codeforces.com/problemset/problem/1794/D",
+  "title": "Counting Factorizations",
+  "time_ms": 4000,
+  "memory_mb": 256,
+  "id": "CF1794D",
+  "order": 4,
+  "original_index": 9,
+  "cf_rating": 1900,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

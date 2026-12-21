@@ -1,0 +1,12 @@
+{
+  "url": "https://atcoder.jp/contests/arc202/tasks/arc202_c",
+  "title": "Repunits",
+  "time_ms": 2000,
+  "memory_mb": 1024,
+  "id": "arc202_c",
+  "order": 21,
+  "original_index": 21,
+  "cf_rating": null,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

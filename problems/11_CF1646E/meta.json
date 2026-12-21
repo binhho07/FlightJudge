@@ -1,0 +1,12 @@
+{
+  "url": "https://codeforces.com/problemset/problem/1646/E",
+  "title": "Power Board",
+  "time_ms": 1500,
+  "memory_mb": 256,
+  "id": "CF1646E",
+  "order": 11,
+  "original_index": 13,
+  "cf_rating": 2200,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

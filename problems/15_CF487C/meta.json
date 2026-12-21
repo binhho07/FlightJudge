@@ -1,0 +1,12 @@
+{
+  "url": "https://codeforces.com/problemset/problem/487/C",
+  "title": "Prefix Product Sequence",
+  "time_ms": 1000,
+  "memory_mb": 256,
+  "id": "CF487C",
+  "order": 15,
+  "original_index": 15,
+  "cf_rating": 2300,
+  "checker": "checker.py",
+  "reference": "original, locally tested, no platform verdict"
+}

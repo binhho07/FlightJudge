@@ -1,0 +1,12 @@
+{
+  "url": "https://atcoder.jp/contests/abc226/tasks/abc226_f",
+  "title": "Score of Permutations",
+  "time_ms": 2000,
+  "memory_mb": 1024,
+  "id": "abc226_f",
+  "order": 10,
+  "original_index": 4,
+  "cf_rating": null,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

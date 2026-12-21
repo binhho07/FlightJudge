@@ -1,0 +1,12 @@
+{
+  "url": "https://atcoder.jp/contests/abc293/tasks/abc293_f",
+  "title": "Zero or One",
+  "time_ms": 3000,
+  "memory_mb": 1024,
+  "id": "abc293_f",
+  "order": 13,
+  "original_index": 18,
+  "cf_rating": null,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

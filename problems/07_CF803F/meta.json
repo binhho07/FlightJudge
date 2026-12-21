@@ -1,0 +1,12 @@
+{
+  "url": "https://codeforces.com/problemset/problem/803/F",
+  "title": "Coprime Subsequences",
+  "time_ms": 2000,
+  "memory_mb": 256,
+  "id": "CF803F",
+  "order": 7,
+  "original_index": 11,
+  "cf_rating": 2000,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

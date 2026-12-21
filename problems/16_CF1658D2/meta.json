@@ -1,0 +1,12 @@
+{
+  "url": "https://codeforces.com/problemset/problem/1658/D2",
+  "title": "388535 (Hard Version)",
+  "time_ms": 1000,
+  "memory_mb": 256,
+  "id": "CF1658D2",
+  "order": 16,
+  "original_index": 2,
+  "cf_rating": 2300,
+  "checker": "checker.py",
+  "reference": "original, locally tested, no platform verdict"
+}

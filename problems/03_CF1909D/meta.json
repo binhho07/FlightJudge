@@ -1,0 +1,12 @@
+{
+  "url": "https://codeforces.com/problemset/problem/1909/D",
+  "title": "Split Plus K",
+  "time_ms": 1000,
+  "memory_mb": 256,
+  "id": "CF1909D",
+  "order": 3,
+  "original_index": 10,
+  "cf_rating": 1900,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}

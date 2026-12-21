@@ -1,0 +1,12 @@
+{
+  "url": "https://atcoder.jp/contests/abc222/tasks/abc222_g",
+  "title": "222",
+  "time_ms": 2000,
+  "memory_mb": 1024,
+  "id": "abc222_g",
+  "order": 20,
+  "original_index": 20,
+  "cf_rating": null,
+  "checker": "tokens",
+  "reference": "original, locally tested, no platform verdict"
+}
